@@ -19,6 +19,7 @@ This project features an interactive two-player interface with automated win che
 - **🔄 Fast Resets**: Dynamic **Reset** and **New Game** buttons to wipe the board and start a fresh match instantly.
 
 ---
+what a game yrr
 
 ## 📂 Project Structure
 
