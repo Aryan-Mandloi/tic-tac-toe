@@ -18,9 +18,6 @@ This project features an interactive two-player interface with automated win che
 - **📱 Fully Responsive Design**: Built with responsive `vmin` and `flexbox` units, making the grid fit flawlessly on mobile, tablet, and desktop screens.
 - **🔄 Fast Resets**: Dynamic **Reset** and **New Game** buttons to wipe the board and start a fresh match instantly.
 
----
-what a game yrr
-
 ## 📂 Project Structure
 
 ```bash
